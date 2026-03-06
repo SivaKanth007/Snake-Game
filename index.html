@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Snake</h1>
+
+      <section class="hud" aria-label="Game status">
+        <p>Score: <strong id="score-value">0</strong></p>
+        <p>Status: <strong id="status-value">Running</strong></p>
+        <div class="hud__actions">
+          <button id="pause-button" type="button">Pause (Space)</button>
+          <button id="restart-button" type="button">Restart (R)</button>
+        </div>
+      </section>
+
+      <section class="game" aria-label="Snake board">
+        <div id="board" class="board" role="grid" aria-label="Snake grid"></div>
+      </section>
+
+      <section class="controls" aria-label="Directional controls">
+        <button type="button" data-direction="UP">Up</button>
+        <div class="controls__middle">
+          <button type="button" data-direction="LEFT">Left</button>
+          <button type="button" data-direction="DOWN">Down</button>
+          <button type="button" data-direction="RIGHT">Right</button>
+        </div>
+      </section>
+
+      <p class="help">Use Arrow keys or WASD to move.</p>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
